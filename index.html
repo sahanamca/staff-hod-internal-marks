@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Department of MCA</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"/>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    .background-section {
+      background-image: url('../image/main.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      padding-top: 80px;
+      color: white;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+    }
+
+    .background-section h1 {
+      font-size: 48px;
+      font-weight: bold;
+    }
+
+    .background-section p {
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="../image/ace.png" alt="Logo" width="280" height="50" class="d-inline-block align-top mr-2"/>
+        <div class="text-left">
+        </div>
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
+        <ul class="navbar-nav ml-auto">
+          <!-- <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li> -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="loginDropdown" role="button" data-toggle="dropdown">
+              Login
+            </a>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="../ceo/login_ceo.php">CEO</a>
+              <a class="dropdown-item" href="../login_admin.php">Admin</a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item" href="../hod/login_hod.php">HOD</a>
+              <a class="dropdown-item" href="../staff/login_staff.php">Staff</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="background-section d-flex justify-content-center align-items-center flex-column text-center">
+    <h1>COLLEGE MARKS MANAGEMENT SYSTEM</h1>
+    <p>Empowering Education Through Innovation and Excellence</p>
+  </div>
+</body>
+</html>
